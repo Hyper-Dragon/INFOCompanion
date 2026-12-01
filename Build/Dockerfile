@@ -92,7 +92,7 @@ RUN IC_BUILD_SHA="$(cat /build/ic-build-sha)" \
 # ---------------------------------------------------------------------------
 # Stage 2: the C# agent
 # ---------------------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS agent-build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS agent-build
 
 WORKDIR /build
 
